@@ -1,2 +1,2 @@
 # Knowscape
-a multi-agent generation framework for vibe-class
+An AI-Powered Immersive Learning Platform
